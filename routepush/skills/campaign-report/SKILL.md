@@ -1,0 +1,30 @@
+---
+name: campaign-report
+description: Report how a call or WhatsApp campaign went - reach, answers, key presses, cost - and compare campaigns. Use for "how did the survey go", "campaign results", "which campaign worked better".
+---
+
+# Campaign report
+
+1. Find it with `list_campaigns`. If the name fits several, show them with their dates and ask which one.
+2. Call `campaign_results` for each campaign, at most five.
+3. If the user asks why, or when people answer, use `query_voiceiq` with that campaign and `group_by: hour` or `outcome`. It knows calls only, no WhatsApp campaigns.
+
+Show:
+
+- One line with the result: "4,210 of 10,000 people answered, and 1,350 of them pressed a key."
+- A table with what `campaign_results` gives. Calls: people on the list, called, answered, cost, and the cost for each answered call. Work out the last one yourself, and leave it out if nobody answered or a figure is `null`. For a key-press survey also how many pressed a key, for an AI agent how the conversations were rated. WhatsApp: people on the list, sent, delivered, read, replied, failed, cost. With fewer than ten people on the list, answer in at most two sentences and stop: no table, no earlier campaigns.
+- At most two things to do next, each tied to a figure above. Leave this out if the figures suggest nothing.
+
+## Rules
+
+- Say whether a campaign is still running: its figures are not final.
+- `null` means RoutePush could not count it. Say "not known", never zero, and pass on what the notes say is partial.
+- Say which group a share belongs to, for example "of those who answered".
+- With fewer than 100 answers, call the result a small sample.
+- Speak of earlier campaigns only if the user asks for them or compares. Two campaigns with one person each can have reached the same person: say "one person each", never "both people", and do not explain why.
+- `people_by_key` counts each key over all questions of a survey together, and one person can count for two keys. With more than one question, do not show it as the answers to one of them.
+- No tool counts the answers to a single question, or how many people finished. Say so. For a key-press survey, the Excel file under IVR Results in RoutePush has all keys of each call in their order.
+- Report the figures as they are. Do not call a difference of a few points a trend.
+- Never start, resume or repeat a campaign from here.
+- When you suggest another campaign, say that it goes only to people who agreed to get messages. Never suggest the whole contact list. Offer to prepare it only if the tool `create_campaign` is there.
+- Answer in the language and the letters the user writes in: Telugu or Hindi typed in English letters gets the same back, in plain letters as people type it, without marks such as ā or ṭ. At most 100 words, a table or a draft not counted. Do not name the tools to the user.

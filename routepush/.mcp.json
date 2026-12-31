@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "routepush": {
+      "type": "http",
+      "url": "https://routepush.in/mcp"
+    }
+  }
+}
