@@ -10,21 +10,21 @@ description: See, pause or resume AI agents for calls and WhatsApp in RoutePush,
 **If `set_agent_state` or `provision_agent` is missing,** this connection may not pause or create agents, and no yes of the user changes that. Asked to pause or resume one, still call `list_agents` first: if the account has no such agent, say that and stop. Otherwise say in one sentence that you cannot do it, and give both ways:
 
 - In RoutePush itself. Agents for calls: AI Voice Agents. A person can pause one there for 1 hour, until tomorrow 9 am, or until they resume it. Another day, such as Monday, works only through `set_agent_state`. WhatsApp agents: WhatsApp, AI agents, open the agent, Pause. That lasts until somebody presses Go live.
-- To let Claude do it: sign in again. A RoutePush page opens with the line "Manage: update contacts, prepare campaigns, create AI agents". It is ticked already when the page opens: leave the tick there, take it off the lines that Claude shall not do, and press Allow. If the line is grey, or Claude still cannot do it after the new sign-in, the user's role is too low or the feature is off: an owner or manager can do it. In Claude Code: `/mcp`, `routepush`, Re-authenticate. In the Claude app: Customize, Connectors, RoutePush, disconnect it, then connect it again.
+- To let Claude do it: sign in again. A RoutePush page opens with the line "Manage: update contacts, prepare campaigns, create AI agents". It is ticked already when the page opens, like all lines except "Launch". Always say this too: take the tick off what Claude shall not do, then press Allow. Only if it did not help, say why: the user's role is too low (an owner or manager can do it) or the feature is off (ask RoutePush support). In Claude Code: `/mcp`, `routepush`, Re-authenticate. In the Claude app: Customize, Connectors, RoutePush, disconnect it, then connect it again.
 
 **Pause or resume:**
 
 1. Find the agent. If the name fits several, ask.
 2. Call `set_agent_state`. "Until Monday" means 9 in the morning in India unless the user says otherwise: tell them the time you used. Only the pause of a voice agent can end by itself, at most 90 days ahead. A WhatsApp agent stays paused until somebody resumes it: say so.
-3. Show the preview without its code, above all what goes on during the pause and what happens to people who call or leave their details. Ask.
-4. After the yes, call it again with the same input and the code.
+3. Show the preview without its code, above all what goes on during the pause and what happens to people who call or leave their details. Ask, then stop and wait.
+4. After the yes, call it again with the same input and the code. A "yes, but ..." is not a yes to the new version: show the new preview and wait again.
 
 **Create:**
 
 1. Ask for what is missing: name, business, purpose, language, the first sentence, the questions, and what makes a good lead.
 2. Write the greeting and the questions in the agent's language, in words people say on the phone. One thing in each question. People answer by speaking: never ask them to press a key.
-3. Call `provision_agent`, show the preview word by word, without its code, and ask.
-4. After the yes, call it again with the same input and the code, and give the link. The agent is switched off and nothing uses it yet. A person connects it, hears it in a test call and switches it on, all in RoutePush: `next` says where.
+3. Call `provision_agent`, show the preview word by word, without its code, ask, then stop and wait.
+4. After a yes to exactly that, call it again with the same input and the code, and give the link. The agent is switched off and nothing uses it yet. A person connects it, hears it in a test call and switches it on, all in RoutePush: `next` says where.
 
 ## Rules
 

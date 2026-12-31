@@ -1,6 +1,6 @@
 {
   "name": "routepush",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run your RoutePush account from Claude: WhatsApp chats, call results, AI voice agents, campaigns and phone numbers. Claude shows you every message before it is sent. Starting a campaign or getting a number is approved by a person in RoutePush.",
   "author": {
     "name": "RoutePush",
