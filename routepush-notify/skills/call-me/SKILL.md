@@ -17,4 +17,4 @@ Rules:
 
 If the tools are missing or ask for a sign-in: in Claude Code run `/mcp`, choose `routepush-notify` and sign in. In the Claude app open Customize, Connectors, RoutePush Notify. A RoutePush page opens: the user types their Indian mobile number, gets a call with 6 digits, types them, ticks the box and presses Allow. No RoutePush account is needed. Never ask for the code in the chat.
 
-To change the hours, stop the calls or delete the number: https://routepush.in/notify/settings. Key 9 during any call stops them too.
+To change the hours, stop the calls or delete the number: https://routepush.in/notify/settings. Key 9 during an update stops them too.
