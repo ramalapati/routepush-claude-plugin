@@ -1,0 +1,18 @@
+{
+  "name": "routepush-notify",
+  "version": "1.0.0",
+  "description": "Get a phone call when Claude finishes your work or needs your decision. Free, up to 30 calls a month. Claude can call only your own number, which you prove with a code. Indian mobile numbers, 7 am to 9 pm.",
+  "author": {
+    "name": "RoutePush",
+    "url": "https://www.routepush.in"
+  },
+  "homepage": "https://www.routepush.in/ai-assistants.html",
+  "keywords": [
+    "notifications",
+    "phone-call",
+    "voice",
+    "alerts",
+    "india"
+  ],
+  "privacyPolicyUrl": "https://www.routepush.in/privacy-policy.html"
+}

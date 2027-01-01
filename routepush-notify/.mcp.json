@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "routepush-notify": {
+      "type": "http",
+      "url": "https://routepush.in/notify/mcp"
+    }
+  }
+}

@@ -11,6 +11,11 @@
       "name": "routepush",
       "source": "./routepush",
       "description": "Run your RoutePush account from Claude: WhatsApp chats, call results, AI voice agents, campaigns and phone numbers. Claude shows you every message before it is sent. Starting a campaign or getting a number is approved by a person in RoutePush."
+    },
+    {
+      "name": "routepush-notify",
+      "source": "./routepush-notify",
+      "description": "Get a phone call when Claude finishes your work or needs your decision"
     }
   ]
 }
