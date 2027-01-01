@@ -10,7 +10,7 @@
     {
       "name": "routepush",
       "source": "./routepush",
-      "description": "Work with your RoutePush account in Claude: WhatsApp chats and campaigns, call figures, phone numbers and spend. Claude shows you every message before it is sent. Starting a WhatsApp campaign or getting a number is approved by a person in RoutePush. It makes no calls."
+      "description": "Work with your RoutePush account in Claude: WhatsApp chats and campaigns, call figures, phone numbers and spend. Claude has to show you every message before it is sent. Starting a WhatsApp campaign or getting a number is approved by a person in RoutePush. It makes no calls."
     }
   ]
 }
