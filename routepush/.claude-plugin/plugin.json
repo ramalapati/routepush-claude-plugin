@@ -1,8 +1,8 @@
 {
   "name": "routepush",
   "displayName": "RoutePush",
-  "version": "1.0.3",
-  "description": "Run your RoutePush account from Claude: WhatsApp chats, call results, AI voice agents, campaigns and phone numbers. Claude shows you every message before it is sent. Starting a campaign or getting a number is approved by a person in RoutePush.",
+  "version": "1.2.0",
+  "description": "Work with your RoutePush account in Claude: WhatsApp chats and campaigns, call figures, phone numbers and spend. Claude shows you every message before it is sent. Starting a WhatsApp campaign or getting a number is approved by a person in RoutePush. It makes no calls.",
   "author": {
     "name": "RoutePush",
     "url": "https://www.routepush.in",
@@ -14,8 +14,6 @@
   "repository": "https://github.com/ramalapati/routepush-claude-plugin",
   "keywords": [
     "whatsapp",
-    "voice",
-    "call-center",
     "campaigns",
     "customer-support"
   ],

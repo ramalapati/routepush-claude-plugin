@@ -1,6 +1,6 @@
 ---
 name: waiting-chats
-description: List the WhatsApp customers who are waiting for an answer, most urgent first. Use for "who is waiting", "unanswered chats", "what did I miss on WhatsApp" or a daily WhatsApp check.
+description: List the WhatsApp customers in RoutePush who are waiting for an answer, most urgent first. Use for "who is waiting", "unanswered chats", "what did I miss on WhatsApp" or a daily WhatsApp check.
 ---
 
 # Waiting chats
@@ -24,4 +24,4 @@ Then offer in one sentence to draft replies for the three most urgent ones, the 
 - The list shows only the last message of each chat, and `since` goes by that message. In every chat of the list the customer has written at some time, often just before a later reminder of the business. So never say that no customer wrote or that nothing was missed. Say that a customer wrote on a certain day only if the last message is inbound, or `read_chat` shows it.
 - `sent_by` "api" is a program, not the bot: this assistant or another program of the business. `answered_by` "person" can be such a program too.
 - Times ending in +00:00 are not India time: add 5 hours 30 minutes. From 18:30 on, that is already the next day in India: write its date then, not "today". Give the user India time only. As long as `free_text_until` has a value, free text still works: do not write that it may be over.
-- Answer in the language and the letters the user writes in: Telugu or Hindi typed in English letters gets the same back, in plain letters as people type it, without marks such as ā or ṭ. At most 100 words, a table or a draft not counted. Do not name the tools to the user.
+- Answer in the language and the letters the user writes in: Telugu or Hindi typed in English letters gets the same back, in plain letters as people type it, without marks such as ā or ṭ. At most 100 words, a table or a draft not counted. Use plain words instead of the names of the tools, and give a name if the user asks for it.
