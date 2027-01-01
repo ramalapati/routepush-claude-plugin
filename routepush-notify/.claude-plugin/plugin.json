@@ -6,7 +6,7 @@
     "name": "RoutePush",
     "url": "https://www.routepush.in"
   },
-  "homepage": "https://www.routepush.in/ai-assistants.html",
+  "homepage": "https://www.routepush.in/routepush-notify.html",
   "keywords": [
     "notifications",
     "phone-call",
@@ -17,5 +17,7 @@
   ],
   "privacyPolicyUrl": "https://www.routepush.in/privacy-policy.html",
   "termsOfServiceUrl": "https://www.routepush.in/terms.html",
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "SEE LICENSE IN LICENSE",
+  "documentationUrl": "https://www.routepush.in/routepush-notify.html",
+  "supportUrl": "https://www.routepush.in/routepush-notify.html#help"
 }
