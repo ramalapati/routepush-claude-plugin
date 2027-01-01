@@ -15,7 +15,7 @@
     {
       "name": "routepush-notify",
       "source": "./routepush-notify",
-      "description": "Get a phone call when Claude finishes your work or needs your decision"
+      "description": "Get a phone call or a WhatsApp message when Claude finishes your work or needs your decision"
     }
   ]
 }
