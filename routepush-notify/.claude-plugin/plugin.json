@@ -1,5 +1,6 @@
 {
   "name": "routepush-notify",
+  "displayName": "RoutePush Notify",
   "version": "1.1.2",
   "description": "Get a phone call or a WhatsApp message when Claude finishes your work or needs your decision. Free, up to 30 a month. Claude can reach only your own number, which you prove with a code. No bulk calls: one call for each request you make. Every call opens by saying that an AI is calling. Indian mobile numbers, calls from 7 am to 9 pm.",
   "author": {
@@ -19,5 +20,6 @@
   "termsOfServiceUrl": "https://www.routepush.in/terms.html",
   "license": "SEE LICENSE IN LICENSE",
   "documentationUrl": "https://www.routepush.in/routepush-notify.html",
-  "supportUrl": "https://www.routepush.in/routepush-notify.html#help"
+  "supportUrl": "https://www.routepush.in/routepush-notify.html#help",
+  "repository": "https://github.com/ramalapati/routepush-claude-plugin"
 }
