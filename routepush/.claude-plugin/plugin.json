@@ -1,6 +1,7 @@
 {
   "name": "routepush",
-  "version": "1.0.2",
+  "displayName": "RoutePush",
+  "version": "1.0.3",
   "description": "Run your RoutePush account from Claude: WhatsApp chats, call results, AI voice agents, campaigns and phone numbers. Claude shows you every message before it is sent. Starting a campaign or getting a number is approved by a person in RoutePush.",
   "author": {
     "name": "RoutePush",
@@ -8,6 +9,9 @@
     "email": "sales@routepush.in"
   },
   "homepage": "https://www.routepush.in/ai-assistants.html",
+  "documentationUrl": "https://www.routepush.in/ai-assistants.html",
+  "supportUrl": "https://www.routepush.in/ai-assistants.html",
+  "repository": "https://github.com/ramalapati/routepush-claude-plugin",
   "keywords": [
     "whatsapp",
     "voice",
@@ -16,5 +20,6 @@
     "customer-support"
   ],
   "privacyPolicyUrl": "https://www.routepush.in/privacy-policy.html",
+  "termsOfServiceUrl": "https://www.routepush.in/terms.html",
   "license": "SEE LICENSE IN LICENSE"
 }
